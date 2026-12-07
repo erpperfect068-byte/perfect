@@ -1,0 +1,39 @@
+:root {
+  /* Primary lime green — من لوجو Perfect */
+  --color-primary-50: #F4F9E8;
+  --color-primary-100: #E6F3CE;
+  --color-primary-200: #CFE8A6;
+  --color-primary-300: #B5D97E;
+  --color-primary-400: #9CCB5F;
+  --color-primary-500: #8DC63F;
+  --color-primary-600: #76AB2F;
+  --color-primary-700: #5E8A26;
+  --color-primary-800: #4A6E20;
+  --color-primary-900: #304020;
+  --color-primary-950: #202020;
+
+  --color-dark-green: #304020;
+  --color-near-black: #202020;
+  --color-olive: #608030;
+
+  --color-bg: #F7F8F5;
+  --color-surface: #FFFFFF;
+  --color-border: #E2E6DC;
+  --color-muted: #6B7360;
+
+  --color-danger: #DC2626;
+  --color-danger-bg: #FEF2F2;
+  --color-warning: #D97706;
+  --color-warning-bg: #FFFBEB;
+  --color-amber: #F59E0B;
+  --color-amber-bg: #FFFBEB;
+
+  --font-sans: 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'Segoe UI Mono', Menlo, Consolas, monospace;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+
+  --sidebar-width: 16.5rem;
+}

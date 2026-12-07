@@ -1,0 +1,107 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    direction: rtl;
+  }
+
+  body {
+    @apply bg-app-bg text-dark-green font-sans antialiased;
+    min-height: 100vh;
+  }
+
+  *,
+  *::before,
+  *::after {
+    border-color: theme('colors.border');
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2
+      disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-primary-500 text-near-black hover:bg-primary-600;
+  }
+
+  .btn-secondary {
+    @apply btn border border-dark-green bg-transparent text-dark-green hover:bg-primary-50;
+  }
+
+  .btn-danger {
+    @apply btn bg-danger text-white hover:bg-red-700;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-dark-green hover:bg-primary-50;
+  }
+
+  .input {
+    @apply w-full rounded-md border border-border bg-surface px-3 py-2 text-sm text-dark-green
+      placeholder:text-muted focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-200;
+  }
+
+  .label {
+    @apply mb-1 block text-sm font-medium text-dark-green;
+  }
+
+  .card {
+    @apply rounded-lg border border-border bg-surface p-5 shadow-sm;
+  }
+
+  .table-dense {
+    @apply w-full border-collapse text-sm;
+  }
+
+  .table-dense th {
+    @apply border-b border-border bg-primary-50 px-3 py-2 text-right font-semibold text-dark-green;
+  }
+
+  .table-dense td {
+    @apply border-b border-border px-3 py-2 align-middle;
+  }
+
+  .table-dense tbody tr:nth-child(even) {
+    @apply bg-primary-50/40;
+  }
+
+  .table-dense tbody tr.row-overdue {
+    @apply bg-warning-bg;
+  }
+
+  .amount {
+    @apply font-mono tabular-nums tracking-tight;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded px-2 py-0.5 text-xs font-medium;
+  }
+
+  .badge-success {
+    @apply badge bg-primary-100 text-primary-800;
+  }
+
+  .badge-danger {
+    @apply badge bg-danger-bg text-danger;
+  }
+
+  .badge-muted {
+    @apply badge bg-border/60 text-muted;
+  }
+
+  .badge-live {
+    @apply badge bg-primary-100 text-primary-800;
+  }
+
+  .badge-demo {
+    @apply badge bg-amber-bg text-amber;
+  }
+}
